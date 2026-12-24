@@ -1,0 +1,20 @@
+@font-face{font-family:Gasoek;src:url(fonts/GasoekOne-Regular.ttf);font-display:swap}
+@font-face{font-family:Alegreya;font-weight:500;src:url(fonts/AlegreyaSans-Medium.ttf);font-display:swap}
+@font-face{font-family:Alegreya;font-weight:800;src:url(fonts/AlegreyaSans-ExtraBold.ttf);font-display:swap}
+*{box-sizing:border-box}
+body{margin:0;background:#f4b1a2 url(paper.jpg);background-size:512px;color:#14302d;font:500 20px/1.45 Alegreya,sans-serif;-webkit-text-size-adjust:100%}
+main{max-width:620px;margin:auto;padding:28px 20px 72px}
+header{display:flex;align-items:flex-end;justify-content:space-between;gap:8px;padding:0 6px}
+h1{font:400 clamp(36px,12.4vw,84px)/1 Gasoek,sans-serif;margin:0 0 20px}
+header img{width:35%;max-width:220px;min-width:0;height:auto;margin-bottom:-14px;position:relative;z-index:1}
+.sheet{filter:drop-shadow(5px 7px 0 rgba(60,20,20,.28))}
+.sheet>*{margin:0;background:#fff3ea;padding:26px 24px 30px;clip-path:polygon(0 7px,31% 0,68% 5px,100% 1px,99.2% 46%,100% 99%,57% calc(100% - 6px),22% 100%,.8% calc(100% - 4px),0 52%)}
+dl div{display:flex;justify-content:space-between;align-items:baseline;gap:18px;padding:5px 0}
+dt{font-size:22px;line-height:1.2}
+dd{margin:0;font:400 34px/1 Gasoek,sans-serif;color:#b92a18}
+h2{font-weight:800;font-size:22px;line-height:1.2;margin:26px 0 2px}
+.sheet h2:first-child{margin-top:0}
+p{margin:0 0 16px}
+.sheet p{margin:0}
+.plain{padding:34px 6px 0}
+a{color:inherit;text-underline-offset:3px;overflow-wrap:anywhere}
